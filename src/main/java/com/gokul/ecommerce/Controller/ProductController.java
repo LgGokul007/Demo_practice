@@ -24,6 +24,7 @@ public class ProductController {
     @PostMapping
     public ResponseEntity postProduct(@RequestBody Products product){
         productService.postProductService(product);
+        System.out.println("Hello im feature branch");
         return ResponseEntity.status(HttpStatus.CREATED).body("product POSTED successfully");
     }
 
