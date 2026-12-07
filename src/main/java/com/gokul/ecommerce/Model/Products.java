@@ -5,6 +5,7 @@ import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import org.springframework.http.converter.json.GsonBuilderUtils;
 
 @Data
 @Entity
@@ -22,6 +23,8 @@ public class Products {
 
     @Column(nullable = false)
     private float price;
+
+
 
     @Column(nullable = false)
     private int quanityAvailable;

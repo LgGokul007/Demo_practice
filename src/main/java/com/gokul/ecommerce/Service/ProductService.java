@@ -18,7 +18,9 @@ public class ProductService {
 
     public List<Products> getAllProductService() {
         logger.info("fetched products from database");
+        System.out.println("HI");
         return productRepo.findAll();
+
 
     }
 
